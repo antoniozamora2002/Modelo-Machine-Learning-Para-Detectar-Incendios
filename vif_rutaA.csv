@@ -1,19 +1,19 @@
 Variable,VIF,Interpretacion
-day_of_year,21125.459456198223,colinealidad severa
-month,20994.24082382621,colinealidad severa
-day,176.2187119438919,colinealidad severa
-Wind_avg,64.94564664040414,colinealidad severa
-Temp_max_avg,62.342345602503286,colinealidad severa
-Wind_max,61.8677335580227,colinealidad severa
-Temp_max_max,44.98219000619576,colinealidad severa
-Humidity_avg,22.589516227922207,colinealidad severa
-Humidity_min,15.204286008304889,colinealidad severa
-longitude,4.25271943296862,aceptable
-NDVI,3.224313662963247,aceptable
-EVI,3.1961688716211176,aceptable
-Precip_total,2.8569120857127164,aceptable
-Is_dry_season,1.8510811483468075,aceptable
-latitude,1.7204389175700832,aceptable
-Days_no_rain,1.5576880467197283,aceptable
-Temp_max,1.4857247547196006,aceptable
-year,1.046142078216348,aceptable
+day_of_year,20195.465803966956,colinealidad severa
+month,20041.67272622072,colinealidad severa
+day,198.88363518707914,colinealidad severa
+Temp_max_avg,72.40198358297528,colinealidad severa
+Wind_avg,71.94681027317003,colinealidad severa
+Wind_max,68.39078223577181,colinealidad severa
+Temp_max_max,53.384022199298116,colinealidad severa
+Humidity_avg,20.69729742515184,colinealidad severa
+Humidity_min,12.66937870657701,colinealidad severa
+longitude,3.4006679213027065,aceptable
+NDVI,3.347525631321329,aceptable
+EVI,3.326309418742424,aceptable
+Precip_total,3.004068990337305,aceptable
+Is_dry_season,1.9349342938855532,aceptable
+latitude,1.8522305809074644,aceptable
+Temp_max,1.8245747958716791,aceptable
+Days_no_rain,1.5636132315463334,aceptable
+year,1.050371874527045,aceptable
